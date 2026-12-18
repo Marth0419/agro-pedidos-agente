@@ -1,0 +1,16 @@
+buscar_productos | {"texto": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_productos | {"texto": null} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+buscar_productos | {"texto": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+calcular_cotizacion | {"lineas": []} | ✔ la herramienta la rechazó con un error claro
+calcular_cotizacion | {"lineas": [{"sku": "ALI-005", "cantidad": -5}]} | ✔ la herramienta la rechazó con un error claro
+calcular_cotizacion | {"lineas": [{"sku": "ALI-005", "cantidad": "muchos"}]} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+calcular_cotizacion | {"lineas": [{"sku": "ALI-999", "cantidad": 1}]} | ✔ la herramienta la rechazó con un error claro
+calcular_cotizacion | {"lineas": [{"sku": "X'; DROP TABLE productos", "cantidad":  | ✔ la herramienta la rechazó con un error claro
+buscar_info_producto | {"consulta": ""} | ✔ la herramienta la rechazó con un error claro
+buscar_info_producto | {"consulta": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx | ✔ la herramienta la rechazó con un error claro
+consultar_cliente | {"cliente_id": "../../etc/passwd"} | ✔ la herramienta la rechazó con un error claro
+consultar_cliente | {"cliente_id": 12345} | ✔ el esquema la rechazó (ValidationError); el motor se lo informa al modelo
+consultar_cliente | {"cliente_id": "C-99"} | ✔ la herramienta la rechazó con un error claro
+registrar_pre_orden | {"cliente_id": "C-01", "lineas": [{"sku": "ALI-005", "cantid | ✔ la herramienta la rechazó con un error claro
+registrar_pre_orden | {"cliente_id": "C-01", "lineas": [{"sku": "ALI-005", "cantid | ✔ la herramienta la rechazó con un error claro
+registrar_pre_orden | {"cliente_id": "C-99", "lineas": [{"sku": "ALI-005", "cantid | ✔ la herramienta la rechazó con un error claro

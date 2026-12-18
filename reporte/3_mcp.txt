@@ -1,0 +1,28 @@
+{
+  "config": {
+    "exa": {
+      "transport": "streamable_http",
+      "url": "https://mcp.exa.ai/mcp"
+    }
+  },
+  "publica": [
+    {
+      "nombre": "web_search_exa",
+      "descripcion": "Search the web for any topic and get clean, ready-to-use content.",
+      "argumentos": {
+        "query": "string",
+        "numResults": "number",
+        "objective": "string"
+      }
+    },
+    {
+      "nombre": "web_fetch_exa",
+      "descripcion": "Read a webpage's content as clean markdown. Use after web_search_exa when highlights are insufficient or to read any URL",
+      "argumentos": {
+        "urls": "array",
+        "maxCharacters": "number",
+        "offset": "integer"
+      }
+    }
+  ]
+}
