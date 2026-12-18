@@ -1,0 +1,10 @@
+GEMINI_API_KEY=pega-aqui-tu-llave
+GEMINI_MODEL=gemini-3.1-flash-lite
+SUPABASE_URL=https://tu-proyecto.supabase.co
+SUPABASE_KEY=pega-aqui-la-llave-anon-public
+# Opcional: solo si Exa llega a su limite gratuito
+EXA_API_KEY=
+# Opcional: trazas en LangSmith
+LANGSMITH_TRACING=false
+LANGSMITH_API_KEY=
+LANGSMITH_PROJECT=agro-pedidos-u4
