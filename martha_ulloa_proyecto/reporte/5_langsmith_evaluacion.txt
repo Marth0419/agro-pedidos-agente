@@ -1,2 +1,0 @@
-experimento antes en dataset agro-pedidos-u4-casos: antes: 6/9 casos con score 1
-experimento despues en dataset agro-pedidos-u4-casos: despues: 9/9 casos con score 1

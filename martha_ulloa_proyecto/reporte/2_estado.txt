@@ -1,3 +1,0 @@
-class Estado(TypedDict, total=False):
-    """Lo ÚNICO que viaja por el grafo: la lista de mensajes (cada nodo agrega, no reemplaza)."""
-    messages: Annotated[list, add_messages]

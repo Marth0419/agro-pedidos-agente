@@ -1,2 +1,0 @@
-Herramientas: ['buscar_productos']
-Respuesta: Lo siento, en este momento no puedo acceder al catálogo para consultar los precios y existencias debido a un error de conexión. Por favor, intenta de nuevo en unos momentos.
